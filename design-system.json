@@ -1,0 +1,216 @@
+{
+  "designSystemName": "Mundo de Historias Mágicas",
+  "targetAudience": {
+    "ageRange": "2-12 years",
+    "description": "Un sistema de diseño enfocado en crear una interfaz caprichosa, atractiva y fácil de usar para que los niños creen y exploren historias. El estilo es suave, lúdico y fomenta la creatividad."
+  },
+  "palette": {
+    "primary": {
+      "main": "#FF6B6B",
+      "light": "#FF8E8E",
+      "dark": "#E65252",
+      "contrastText": "#FFFFFF"
+    },
+    "secondary": {
+      "main": "#4ECDC4",
+      "light": "#78E0D9",
+      "dark": "#3CA8A0",
+      "contrastText": "#FFFFFF"
+    },
+    "background": {
+      "default": "#FDF5E6",
+      "paper": "#FFFFFF",
+      "interactive": "#F0EAD6"
+    },
+    "text": {
+      "primary": "#4A4A4A",
+      "secondary": "#7D7D7D",
+      "disabled": "#BDBDBD"
+    },
+    "accents": {
+      "sunshine": "#FFD166",
+      "sky": "#80C9F8",
+      "grass": "#98D8AA"
+    },
+    "feedback": {
+      "success": "#28A745",
+      "warning": "#FFC107",
+      "error": "#DC3545"
+    }
+  },
+  "typography": {
+    "fontFamily": "'Quicksand', 'Nunito', sans-serif",
+    "description": "Una familia de fuentes redondeada, amigable y muy legible. Se necesita importar de Google Fonts: @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Quicksand:wght@500;700&display=swap');",
+    "headings": {
+      "h1": {
+        "fontSize": "3.5rem",
+        "fontWeight": 700,
+        "lineHeight": 1.2,
+        "color": "palette.primary.main"
+      },
+      "h2": {
+        "fontSize": "2.5rem",
+        "fontWeight": 700,
+        "lineHeight": 1.2,
+        "color": "palette.text.primary"
+      },
+      "h3": {
+        "fontSize": "1.75rem",
+        "fontWeight": 700,
+        "lineHeight": 1.3,
+        "color": "palette.text.primary"
+      }
+    },
+    "body": {
+      "fontSize": "1.1rem",
+      "fontWeight": 400,
+      "lineHeight": 1.6,
+      "color": "palette.text.primary"
+    },
+    "caption": {
+      "fontSize": "0.9rem",
+      "fontWeight": 400,
+      "color": "palette.text.secondary"
+    }
+  },
+  "layout": {
+    "spacingUnit": 8,
+    "container": {
+      "maxWidth": "1100px",
+      "padding": "24px"
+    },
+    "borderRadius": {
+      "small": "8px",
+      "medium": "16px",
+      "large": "24px",
+      "full": "9999px"
+    },
+    "shadows": {
+      "subtle": "0 2px 4px rgba(0,0,0,0.05)",
+      "medium": "0 4px 12px rgba(0,0,0,0.1)",
+      "strong": "0 8px 24px rgba(0,0,0,0.15)"
+    }
+  },
+  "components": {
+    "button": {
+      "base": {
+        "padding": "16px 32px",
+        "borderRadius": "layout.borderRadius.full",
+        "fontWeight": "typography.headings.h3.fontWeight",
+        "fontSize": "1.2rem",
+        "border": "none",
+        "cursor": "pointer",
+        "transition": "transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1)"
+      },
+      "variants": {
+        "primary": {
+          "backgroundColor": "palette.primary.main",
+          "color": "palette.primary.contrastText"
+        },
+        "secondary": {
+          "backgroundColor": "palette.secondary.main",
+          "color": "palette.secondary.contrastText"
+        }
+      },
+      "states": {
+        "hover": {
+          "transform": "scale(1.05)",
+          "boxShadow": "layout.shadows.medium"
+        },
+        "active": {
+          "transform": "scale(0.98)"
+        },
+        "disabled": {
+          "backgroundColor": "palette.text.disabled",
+          "cursor": "not-allowed"
+        }
+      }
+    },
+    "card": {
+      "base": {
+        "backgroundColor": "palette.background.paper",
+        "borderRadius": "layout.borderRadius.large",
+        "boxShadow": "layout.shadows.medium",
+        "padding": "24px",
+        "transition": "all 0.3s ease-in-out"
+      },
+      "states": {
+        "hover": {
+          "transform": "translateY(-8px) rotate(1deg)",
+          "boxShadow": "layout.shadows.strong"
+        }
+      },
+      "imageContainer": {
+        "borderRadius": "layout.borderRadius.medium",
+        "overflow": "hidden"
+      }
+    },
+    "input": {
+      "base": {
+        "backgroundColor": "palette.background.paper",
+        "border": "2px solid #E0D8C8",
+        "borderRadius": "layout.borderRadius.medium",
+        "padding": "16px",
+        "fontSize": "typography.body.fontSize",
+        "color": "palette.text.primary"
+      },
+      "states": {
+        "focus": {
+          "borderColor": "palette.primary.main",
+          "boxShadow": "0 0 0 3px rgba(255, 107, 107, 0.3)"
+        }
+      }
+    },
+    "modal": {
+      "overlay": {
+        "backgroundColor": "rgba(74, 74, 74, 0.6)",
+        "backdropFilter": "blur(5px)"
+      },
+      "content": {
+        "backgroundColor": "palette.background.default",
+        "borderRadius": "layout.borderRadius.large",
+        "boxShadow": "layout.shadows.strong",
+        "padding": "32px",
+        "maxWidth": "600px"
+      }
+    },
+    "icon": {
+      "style": "filled",
+      "strokeWidth": "none",
+      "description": "Los iconos deben ser amigables e ilustrativos, con bordes redondeados. Evitar iconos de estilo corporativo y afilado. Usar SVGs para escalabilidad."
+    }
+  },
+  "patterns": {
+    "animations": {
+      "easing": "cubic-bezier(0.68, -0.55, 0.27, 1.55)",
+      "duration": "300ms",
+      "description": "Las animaciones deben sentirse elásticas y vivas, añadiendo a la naturaleza lúdica de la aplicación. Usar para transiciones de página, apariciones de componentes y retroalimentación."
+    },
+    "engagement": {
+      "mascot": {
+        "description": "Una mascota amigable, animal o robot (ej. 'Leo el León-bot') podría guiar al usuario, ofrecer consejos y celebrar las creaciones. Puede aparecer en pantallas de carga, estados vacíos y tutoriales."
+      },
+      "progressIndicators": {
+        "description": "Visualizar el progreso con elementos divertidos como una planta en crecimiento, un camino con piedras o la recolección de coloridas 'semillas de ideas'."
+      },
+      "rewards": {
+        "description": "Ofrecer recompensas simples por completar acciones, como generar una historia. Podría ser una animación de confeti, un efecto de sonido alegre o desbloquear un nuevo color para su perfil de usuario."
+      }
+    },
+    "feedbackMessaging": {
+      "container": {
+        "padding": "16px",
+        "borderRadius": "layout.borderRadius.medium",
+        "display": "flex",
+        "alignItems": "center",
+        "gap": "12px"
+      },
+      "icon": {
+        "size": "24px"
+      },
+      "text": {
+        "fontWeight": 700
+      }
+    }
+  }
+}
